@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra receitas saudáveis, práticas e deliciosas para preparar, congelar e ter refeições prontas durante a semana.">
+  <title>Receitas Saudáveis para Congelar | Livro Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green:#073f30;--green2:#0b6047;--cream:#f7f1e5;--paper:#fffaf0;
+      --mint:#e1eee6;--gold:#d9ad48;--coral:#b83b42;--ink:#23352d;
+      --muted:#69766c;--line:#e6d8b8;--shadow:0 16px 45px rgba(25,54,39,.12);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    img{display:block;width:100%;object-fit:cover}
+    a{color:inherit;text-decoration:none}
+    .topline{height:9px;background:repeating-linear-gradient(90deg,var(--green) 0 38px,#d9ad48 38px 43px,var(--green) 43px 76px)}
+    .wrap{width:min(1120px,91%);margin:auto}
+    .eyebrow{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green2);font-weight:700}
+    h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif;font-weight:400}
+    h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.02;margin:14px 0 20px;letter-spacing:-.04em}
+    h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;margin:0 0 15px;letter-spacing:-.035em}
+    h1 em,h2 em{color:var(--green2);font-weight:400}
+    p{line-height:1.7}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:white;border:0;border-radius:999px;padding:16px 25px;font-size:.83rem;font-weight:700;letter-spacing:.04em;cursor:pointer;transition:.2s}
+    .btn:hover{background:var(--green2);transform:translateY(-2px)}
+    .btn.gold{background:#f2b51c;color:#26352c}
+    .btn.light{background:var(--paper);color:var(--green)}
+    .hero{padding:74px 0 68px;background:radial-gradient(circle at 5% 20%,#fff9e9,transparent 35%),linear-gradient(120deg,#f8f1e5,#e4eee8)}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:55px;align-items:center}
+    .hero-copy .sub{font-size:1.04rem;max-width:520px;color:#56645b;margin-bottom:25px}
+    .price-line{display:flex;align-items:center;gap:12px;margin:22px 0 26px}
+    .price-line strong{font:italic 1.5rem "Playfair Display",serif;color:var(--coral)}
+    .price-line span{font-size:.76rem;color:var(--muted)}
+    .hero-visual{position:relative;padding:15px}
+    .hero-photo{height:480px;border-radius:18px 65px 18px 18px;box-shadow:var(--shadow)}
+    .price-sticker{position:absolute;right:0;top:0;width:108px;height:108px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-content:center;text-align:center;transform:rotate(9deg);font-family:"Playfair Display",serif;font-size:1.45rem;line-height:1.05;box-shadow:0 8px 20px #a33b3b35}
+    .price-sticker small{font:600 .57rem "DM Sans";letter-spacing:.08em;text-transform:uppercase}
+    .mini-note{font-size:.72rem;color:var(--muted);margin-top:15px}
+
+    .christmas-lights{height:28px;position:relative;display:flex;justify-content:space-around;align-items:flex-start;
+      background:linear-gradient(180deg,#073f30,#073f30);overflow:hidden}
+    .christmas-lights:before{content:"";position:absolute;left:-2%;right:-2%;top:-12px;height:28px;
+      border-bottom:2px solid #d9ad48;border-radius:0 0 50% 50%}
+    .christmas-lights span{position:relative;z-index:1;width:7px;height:10px;border-radius:50%;
+      background:#e7c35e;box-shadow:0 0 10px #e7c35e; margin-top:8px}
+    .christmas-lights span:nth-child(3n){background:#c94b50;box-shadow:0 0 10px #c94b50}
+    .christmas-lights span:nth-child(3n + 1){background:#f5e8bd;box-shadow:0 0 10px #f5e8bd}
+    .holiday-ribbon{background:linear-gradient(110deg,#073f30,#0b6047);color:#fff;padding:20px 0;
+      border-top:3px solid #d9ad48;border-bottom:3px solid #d9ad48;position:relative;overflow:hidden}
+    .holiday-ribbon:before,.holiday-ribbon:after{content:"✦  ❄  ✦";position:absolute;color:#e8c86c;
+      opacity:.35;font-size:1.3rem;letter-spacing:12px;top:50%;transform:translateY(-50%)}
+    .holiday-ribbon:before{left:2%}.holiday-ribbon:after{right:2%}
+    .holiday-ribbon-inner{display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;flex-wrap:wrap}
+    .holiday-ribbon .holly{font-size:1.5rem}
+    .holiday-ribbon strong{font-family:"Playfair Display",serif;font-size:1.25rem;font-weight:400}
+    .holiday-ribbon p{margin:3px 0 0;color:#e1e9e2;font-size:.8rem}
+    .hero{position:relative}
+    .hero:after{content:"✦  ❄  ✦";position:absolute;right:4%;bottom:15px;color:#b83b42;
+      opacity:.55;letter-spacing:10px;font-size:1rem;pointer-events:none}
+    .season-tag{display:inline-flex;align-items:center;gap:7px;background:#b83b42;color:white;
+      border-radius:999px;padding:7px 12px;font-size:.68rem;font-weight:700;letter-spacing:.08em;
+      text-transform:uppercase;margin-top:15px}
+    .season-tag:before{content:"✦";color:#f4d77f}
+
+    .benefits{padding:78px 0;background:var(--paper)}
+    .center{text-align:center}
+    .section-intro{max-width:650px;margin:0 auto 38px;color:var(--muted)}
+    .benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 34px;margin-top:40px}
+    .benefit{border-top:1px solid var(--gold);padding:19px 4px 8px}
+    .benefit .num{font-size:.72rem;color:var(--coral);font-weight:700;letter-spacing:.1em}
+    .benefit h3{font-size:1.35rem;margin:9px 0 7px}
+    .benefit p{font-size:.87rem;color:var(--muted);margin:0}
+    .dark-section{padding:78px 0;background:radial-gradient(circle at 10% 0%,#17654b,transparent 45%),var(--green);color:#fff}
+    .dark-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}
+    .dark-grid img{height:430px;border-radius:15px;box-shadow:0 15px 35px #001c123d}
+    .dark-section h2 em{color:#e5c66f}
+    .dark-section p{color:#d6e5dc}
+    .checklist{padding:0;list-style:none;margin:25px 0 30px}
+    .checklist li{padding:10px 0;border-bottom:1px solid #ffffff28;font-size:.9rem}
+    .checklist li:before{content:"✓";color:#edc75d;font-weight:700;margin-right:12px}
+    .chapters{padding:78px 0;background:linear-gradient(130deg,#f9f2e6,#edf2e9)}
+    .chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px;margin-top:35px}
+    .chapter{padding:18px 5px;border-bottom:1px solid var(--line)}
+    .chapter small{color:var(--coral);font-weight:700;letter-spacing:.1em}
+    .chapter h3{font-size:1.28rem;margin:7px 0}
+    .chapter p{font-size:.8rem;color:var(--muted);margin:0}
+    .gallery{padding:15px 0 80px;background:linear-gradient(130deg,#f9f2e6,#edf2e9)}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:25px}
+    .gallery-grid img{height:220px;border-radius:12px;transition:.25s}
+    .gallery-grid img:hover{transform:scale(1.02)}
+    .bonus{padding:78px 0;background:#e5eee7}
+    .bonus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+    .bonus-card{background:var(--paper);padding:12px 12px 22px;border:1px solid #e9ddc4;border-radius:14px;box-shadow:0 8px 22px #173e2510}
+    .bonus-card img{height:160px;border-radius:9px}
+    .bonus-card h3{font-size:1.25rem;margin:16px 5px 8px;color:var(--green)}
+    .bonus-card p{font-size:.83rem;color:var(--muted);margin:0 5px}
+    .offer{padding:82px 0;background:radial-gradient(circle at 50% 0%,#fff9e9,transparent 50%),#f4ead8}
+    .offer-card{max-width:620px;margin:36px auto 0;background:var(--green);color:white;border-radius:20px;padding:38px 42px;box-shadow:0 20px 45px #173e2530;position:relative;overflow:hidden}
+    .offer-card:before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--gold)}
+    .offer-card h3{font-size:2rem;margin:0 0 8px}
+    .offer-card .description{color:#d9e6de;margin:0 0 22px}
+    .offer-list{list-style:none;padding:0;margin:20px 0 26px}
+    .offer-list li{padding:9px 0;border-bottom:1px solid #ffffff26;font-size:.9rem}
+    .offer-list li:before{content:"✦";color:#f1c75c;margin-right:10px}
+    .offer-price{display:flex;align-items:baseline;gap:8px;margin:22px 0}
+    .offer-price strong{font:2.8rem "Playfair Display",serif}
+    .offer-price span{color:#dce7df;font-size:.85rem}
+    .offer-card .btn{width:100%}
+    .secure{text-align:center;color:#647269;font-size:.75rem;margin-top:15px}
+    .testimonials{padding:78px 0;background:var(--mint)}
+    .testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
+    .quote{background:#fffaf2;border-radius:13px;padding:22px}
+    .quote .stars{color:#e5a91a;letter-spacing:2px}
+    .quote p{font:italic 1rem "Playfair Display",serif;color:#44564b}
+    .quote small{color:var(--muted)}
+    .faq{padding:78px 0;background:var(--paper)}
+    .faq-list{max-width:800px;margin:35px auto 0}
+    details{border-bottom:1px solid var(--line);padding:17px 4px}
+    summary{cursor:pointer;list-style:none;font-weight:600;font-size:.94rem;display:flex;justify-content:space-between;gap:20px}
+    summary:after{content:"+";color:var(--coral);font-size:1.2rem}
+    details[open] summary:after{content:"−"}
+    details p{font-size:.88rem;color:var(--muted);margin:13px 0 2px;max-width:700px}
+    footer{background:#071f18;color:#e8eee9;padding:55px 0 30px}
+    .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}
+    footer h2{font-size:2rem}
+    footer p,footer a{color:#bdccc2;font-size:.82rem}
+    footer a:hover{color:#fff}
+    .footer-bottom{border-top:1px solid #ffffff25;margin-top:35px;padding-top:20px;color:#9caf9f;font-size:.72rem}
+    .mobile-cta{display:none}
+    @media(max-width:760px){
+      .holiday-ribbon:before,.holiday-ribbon:after{display:none}
+      .holiday-ribbon{padding:17px 0}.holiday-ribbon strong{font-size:1.08rem}
+      .hero:after{display:none}
+      .hero{padding:48px 0}.hero-grid,.dark-grid{grid-template-columns:1fr;gap:30px}
+      .hero-visual{padding:6px 8px 12px}.hero-photo{height:340px}
+      .price-sticker{width:86px;height:86px;font-size:1.2rem}
+      .benefit-grid,.chapter-grid{grid-template-columns:repeat(2,1fr);gap:12px 18px}
+      .dark-grid img{height:320px}.gallery-grid{grid-template-columns:repeat(2,1fr);gap:9px}
+      .gallery-grid img{height:165px}.bonus-grid{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto}
+      .bonus-card{display:grid;grid-template-columns:115px 1fr;gap:0 13px;align-items:center}
+      .bonus-card img{height:115px;grid-row:span 2}.bonus-card h3{margin:0 0 5px}
+      .testimonial-grid{grid-template-columns:1fr 1fr}
+      .offer-card{padding:30px 24px}.footer-grid{grid-template-columns:1fr;gap:18px}
+      .mobile-cta{display:block;position:sticky;bottom:0;z-index:10;background:#fffaf0ee;padding:10px 4%;border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+      .mobile-cta .btn{width:100%;padding:13px}
+    }
+    @media(max-width:420px){.benefit-grid,.chapter-grid,.testimonial-grid{grid-template-columns:1fr}.hero-photo{height:290px}h1{font-size:2.7rem}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">Mais organização • Menos desperdício</div>
+        <h1>Receitas <em>saudáveis</em><br>para congelar.</h1>
+        <p class="sub">Prepare refeições deliciosas com antecedência e tenha sempre uma solução prática à sua espera — mesmo nos dias mais preenchidos.</p>
+        <div class="price-line"><strong>O livro digital por apenas 5,90 €</strong><span>• pagamento único</span></div>
+        <a class="btn" href="https://okandapay.com/checkout/receitas-para-congelar-20-mxkht71c?pid=e23472f4-9d03-4ac1-92d4-b3a223132826" target="_blank" rel="noopener">QUERO RECEBER O MEU LIVRO <span>→</span></a>
+        <p class="mini-note">Formato digital · Acesso após confirmação do pagamento</p>
+        <div class="season-tag">Edição especial de Natal · Mais sabor à mesa</div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Refeição saudável com legumes frescos e ingredientes variados">
+        <div class="price-sticker"><small>por apenas</small>5,90 €</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="christmas-lights" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <section class="holiday-ribbon" aria-label="Mensagem especial de Natal">
+    <div class="wrap holiday-ribbon-inner">
+      <span class="holly" aria-hidden="true">🎄</span>
+      <div>
+        <strong>Este Natal, desfrute mais da família e passe menos tempo na cozinha.</strong>
+        <p>Prepare com antecedência, organize as refeições e deixe a magia da época à mesa.</p>
+      </div>
+      <span class="holly" aria-hidden="true">✨</span>
+    </div>
+  </section>
+
+  <section class="benefits">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Cozinhar com tranquilidade</div>
+        <h2>Uma cozinha que <em>trabalha</em><br> a seu favor — não contra si.</h2>
+        <p class="section-intro">Um método simples para planear, preparar e congelar refeições sem complicar a sua rotina.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit"><span class="num">01 / TEMPO</span><h3>Ganhe tempo durante a semana</h3><p>Adiante parte da preparação e reduza o tempo passado na cozinha nos dias mais ocupados.</p></article>
+        <article class="benefit"><span class="num">02 / ORGANIZAÇÃO</span><h3>Tenha tudo mais organizado</h3><p>Planeie as refeições e saiba o que tem disponível no congelador.</p></article>
+        <article class="benefit"><span class="num">03 / POUPANÇA</span><h3>Reduza o desperdício</h3><p>Aproveite melhor os ingredientes e evite deixar alimentos esquecidos no frigorífico.</p></article>
+        <article class="benefit"><span class="num">04 / VARIEDADE</span><h3>Mais variedade à mesa</h3><p>Descubra ideias para diferentes refeições, gostos e momentos do dia.</p></article>
+        <article class="benefit"><span class="num">05 / PRATICIDADE</span><h3>Menos decisões de última hora</h3><p>Com opções preparadas, fica mais fácil resolver o almoço ou o jantar.</p></article>
+        <article class="benefit"><span class="num">06 / SIMPLICIDADE</span><h3>Passos fáceis de acompanhar</h3><p>Orientações práticas para começar ao seu ritmo, sem precisar de técnicas complicadas.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section">
+    <div class="wrap dark-grid">
+      <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=85" alt="Mesa com ingredientes frescos e refeições preparadas">
+      <div>
+        <div class="eyebrow" style="color:#e8c86c">Preparar hoje, facilitar amanhã</div>
+        <h2>Congelar não é abrir<br>mão do <em>sabor.</em></h2>
+        <p>Com alguma organização, pode ter refeições variadas prontas a utilizar. O segredo está em escolher receitas adequadas, preparar porções e identificar correctamente cada recipiente.</p>
+        <ul class="checklist">
+          <li>Ideias para refeições do dia a dia.</li>
+          <li>Sugestões para organizar as suas preparações.</li>
+          <li>Combinações práticas para diferentes ocasiões.</li>
+          <li>Dicas para acondicionar e identificar os alimentos.</li>
+        </ul>
+        <a class="btn light" href="https://okandapay.com/checkout/receitas-para-congelar-20-mxkht71c?pid=e23472f4-9d03-4ac1-92d4-b3a223132826" target="_blank" rel="noopener">QUERO COMEÇAR A ORGANIZAR-ME →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapters">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">O que vai encontrar</div>
+        <h2>Seis capítulos <em>num só livro.</em></h2>
+        <p class="section-intro">Conteúdo pensado para ajudar a planear refeições, variar o menu e tornar a rotina na cozinha mais simples.</p>
+      </div>
+      <div class="chapter-grid">
+        <article class="chapter"><small>CAPÍTULO 01</small><h3>Carnes e aves</h3><p>Preparações práticas para refeições completas e saborosas.</p></article>
+        <article class="chapter"><small>CAPÍTULO 02</small><h3>Peixes e mariscos</h3><p>Ideias para variar as refeições com sabores do mar.</p></article>
+        <article class="chapter"><small>CAPÍTULO 03</small><h3>Acompanhamentos</h3><p>Opções para combinar com os seus pratos favoritos.</p></article>
+        <article class="chapter"><small>CAPÍTULO 04</small><h3>Lanches e snacks</h3><p>Pequenas soluções para diferentes momentos do dia.</p></article>
+        <article class="chapter"><small>CAPÍTULO 05</small><h3>Temperos e molhos</h3><p>Preparações para dar mais sabor às suas receitas.</p></article>
+        <article class="chapter"><small>CAPÍTULO 06</small><h3>Sobremesas</h3><p>Ideias doces para completar o seu repertório.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="wrap">
+      <div class="center"><h2>Um aperitivo do que <em>vai cozinhar.</em></h2><p class="section-intro">Inspire-se com pratos e ingredientes para dar mais cor e variedade à sua mesa.</p></div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Salada colorida">
+        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80" alt="Prato de massa">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Taça de refeição saudável">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Salada com legumes">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80" alt="Refeição equilibrada">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Prato com vegetais">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Salada fresca">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Tigela de comida saudável">
+      </div>
+    </div>
+  </section>
+
+  <section class="bonus">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Conteúdo extra</div>
+        <h2>Mais ideias para <em>simplificar</em> a sua rotina.</h2>
+        <p class="section-intro">Materiais complementares para ajudar a planear as refeições e aproveitar melhor o conteúdo do livro.</p>
+      </div>
+      <div class="bonus-grid">
+        <article class="bonus-card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80" alt="Ingredientes organizados para preparar refeições">
+          <h3>Planeador semanal</h3><p>Organize as refeições da semana e prepare a sua lista de compras.</p>
+        </article>
+        <article class="bonus-card">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Refeição pronta a servir">
+          <h3>Guia de preparação</h3><p>Uma ajuda para distribuir tarefas e preparar vários elementos de uma só vez.</p>
+        </article>
+        <article class="bonus-card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Prato saudável com vegetais">
+          <h3>Lista de combinações</h3><p>Inspiração para combinar pratos, acompanhamentos e ingredientes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="offer" id="comprar">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">🎄 Edição especial de Natal</div>
+        <h2>Ofereça à sua rotina uma cozinha mais <em>leve.</em></h2>
+        <p class="section-intro">Todo o conteúdo num único acesso, com um preço simples e transparente.</p>
+      </div>
+      <div class="offer-card">
+        <div class="eyebrow" style="color:#e8c86c">Livro digital completo</div>
+        <h3>Receitas Saudáveis para Congelar</h3>
+        <p class="description">Um guia prático para trazer mais organização, variedade e tranquilidade à sua cozinha.</p>
+        <ul class="offer-list">
+          <li>Seis capítulos de receitas e ideias.</li>
+          <li>Conteúdo sobre preparação e organização.</li>
+          <li>Materiais complementares apresentados nesta página.</li>
+          <li>Formato digital para consultar nos seus dispositivos.</li>
+        </ul>
+        <div class="offer-price"><strong>5,90 €</strong><span>pagamento único</span></div>
+        <!-- SUBSTITUA O LINK ABAIXO PELO SEU LINK REAL DE PAGAMENTO -->
+        <a class="btn gold" href="https://okandapay.com/checkout/receitas-para-congelar-20-mxkht71c?pid=e23472f4-9d03-4ac1-92d4-b3a223132826" target="_blank" rel="noopener">QUERO COMPRAR POR 5,90 € →</a>
+        <p style="font-size:.72rem;color:#cbd9d0;text-align:center;margin:15px 0 0">O acesso é disponibilizado após a confirmação do pagamento.</p>
+      </div>
+      <p class="secure">Pagamento único · Sem mensalidades · Produto digital</p>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Uma cozinha mais prática</div>
+        <h2>Imagine ter as refeições <em>mais organizadas.</em></h2>
+        <p class="section-intro">Comece com pequenas preparações e construa uma rotina que funcione para si.</p>
+      </div>
+      <div class="testimonial-grid">
+        <article class="quote"><div class="stars">✦ ✦ ✦</div><p>“Planear com antecedência pode fazer toda a diferença nos dias em que o tempo parece não chegar.”</p><small>Uma rotina mais simples</small></article>
+        <article class="quote"><div class="stars">✦ ✦ ✦</div><p>“Ter opções preparadas ajuda a variar as refeições sem começar sempre do zero.”</p><small>Mais variedade à mesa</small></article>
+        <article class="quote"><div class="stars">✦ ✦ ✦</div><p>“Uma boa organização começa com passos pequenos e escolhas práticas.”</p><small>Organização no dia a dia</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <div class="center"><div class="eyebrow">Dúvidas comuns</div><h2>Perguntas <em>frequentes.</em></h2></div>
+      <div class="faq-list" id="faq">
+        <details><summary>Como vou receber o livro digital?</summary><p>Após a confirmação do pagamento, o livro será disponibilizado através do método de entrega configurado pelo vendedor. Confirme que o seu sistema de pagamento está ligado à entrega do ficheiro.</p></details>
+        <details><summary>O pagamento é mensal?</summary><p>Não. O valor apresentado é um pagamento único de 5,90 €, sem mensalidades ou subscrições.</p></details>
+        <details><summary>Posso consultar o livro no telemóvel?</summary><p>Sim. O conteúdo digital pode ser consultado em dispositivos compatíveis com o formato do ficheiro disponibilizado, como telemóveis, tablets e computadores.</p></details>
+        <details><summary>Preciso de ter experiência na cozinha?</summary><p>Não é necessário ser especialista. O material foi pensado para quem procura ideias e organização para as refeições do dia a dia.</p></details>
+        <details><summary>O que está incluído no preço?</summary><p>O livro digital e os materiais complementares que forem efectivamente disponibilizados pelo vendedor no momento da compra.</p></details>
+        <details><summary>Como posso esclarecer outra dúvida?</summary><p>Adicione aqui o seu endereço de apoio ao cliente ou um contacto de suporte para que os compradores possam falar consigo.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><h2>Receitas <em style="color:#b9d4c3">saudáveis</em><br>para congelar.</h2><p>Mais organização e inspiração para a sua cozinha, um dia de cada vez.</p></div>
+        <div><div class="eyebrow" style="color:#e8c86c">Informações</div><p><a href="https://okandapay.com/checkout/receitas-para-congelar-20-mxkht71c?pid=e23472f4-9d03-4ac1-92d4-b3a223132826" target="_blank" rel="noopener">Comprar o livro</a></p><p><a href="#faq">Perguntas frequentes</a></p><p><a href="#">Política de privacidade</a></p></div>
+        <div><div class="eyebrow" style="color:#e8c86c">Apoio</div><p>Contacto: <a href="mailto:apoio@oseudominio.pt">apoio@oseudominio.pt</a></p><p>Substitua este endereço pelo seu contacto de apoio ao cliente.</p></div>
+      </div>
+      <div class="footer-bottom">✦ Boas Festas e bons momentos à mesa. ✦<br>© 2026 Receitas Saudáveis para Congelar. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+  <div class="mobile-cta"><a class="btn" href="https://okandapay.com/checkout/receitas-para-congelar-20-mxkht71c?pid=e23472f4-9d03-4ac1-92d4-b3a223132826" target="_blank" rel="noopener">COMPRAR POR 5,90 € →</a></div>
+</body>
+</html>
